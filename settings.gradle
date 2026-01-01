@@ -1,0 +1,11 @@
+rootProject.name = "real-time-voice-messaging-platform-demo"
+
+include(
+  "platform-contracts",
+  "edge-gateway-svc",
+  "session-router-svc",
+  "orchestrator-svc",
+  "stt-svc",
+  "tts-svc",
+  "tool-gateway-svc"
+)

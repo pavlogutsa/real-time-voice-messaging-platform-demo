@@ -198,3 +198,16 @@ Output:
   "timestamp": 1730000000000,
   "payload": { }
 }
+
+## Local startup
+```bash
+./scripts/up.sh
+```
+
+## Run services
+```bash
+./gradlew :edge-gateway-svc:bootRun
+```
+
+## Kafka UI
+http://localhost:8088
